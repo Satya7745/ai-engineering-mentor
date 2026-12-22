@@ -8,6 +8,28 @@ A spending limit and approval for a specific order answer different questions. T
 
 Independent companion by [Satya7745](https://github.com/Satya7745). The course titles, links and approximate times follow Anthropic’s path overview. The examples and exercises are original. Partner access may be required for the official material. Everything in the offline lab runs without an account.
 
+## Start an interactive AI tutoring session
+
+[Open SKILL.md](SKILL.md) · [Save the raw file](https://raw.githubusercontent.com/Satya7745/claude-fde-playbook/main/SKILL.md) · [Download the repository ZIP](https://github.com/Satya7745/claude-fde-playbook/archive/refs/heads/main.zip)
+
+**Chat with file uploads** — Save the raw file as `SKILL.md`, attach it to a new chat and send the starter below. If attachments are unavailable, paste the full file followed by the starter. A link alone works only if your assistant can read it.
+
+> Use the attached SKILL.md as my FDE tutor. I have 30 minutes a day for two weeks. Start my diagnostic now. Ask one question at a time and wait for my answer. At the end of each session give me a checkpoint.
+
+**Agent Skills hosts** — Put `SKILL.md` inside a folder named `claude-fde-playbook` in your host's skills directory. If using the repository ZIP, extract it and remove the `-main` suffix from the folder name. For hosts that accept a skill ZIP, zip the named folder with SKILL.md directly inside it. Enable the skill using the host's own controls. The single file contains the full text-based practice flow.
+
+| Say this | What the tutor does |
+| --- | --- |
+| “Teach 8” | Explain MCP through a lookup design and a tenant isolation challenge |
+| “Lab” | Ask for decisions on 11 order variations, with or without Python |
+| “Customer” | Play an operations lead while you discover requirements |
+| “Capstone” | Grade your pilot proposal and challenge your launch decision |
+| “Interview” | Ask five questions, probe assumptions and score your defense |
+| “Save” | Produce a private JSON progress record |
+| “Resume” + your record | Recover progress in a new conversation with the same skill |
+
+Keep your checkpoint private. It tracks practice, not official course credit. The file contains teaching notes and scoring keys, so try the exercises before reading ahead.
+
 ## Try it in five minutes
 
 ```bash
